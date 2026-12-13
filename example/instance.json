@@ -1,0 +1,10 @@
+{
+  "root": ".",
+  "state_dir": ".evidence",
+  "extensions": [".pdf", ".docx", ".pptx", ".xlsx", ".csv", ".txt"],
+  "exclude_directory_names": ["_archive", "archive", "outputs", "extracted", "runs", "__pycache__"],
+  "exclude_paths": [],
+  "manifest_glob": "analysis/runs/*/manifest.json",
+  "default_owner": "human-led",
+  "owner_rules": []
+}
